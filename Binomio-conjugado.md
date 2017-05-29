@@ -17,8 +17,15 @@ _**SOLUCIÓN:**_
 **Así pues:** (5x + 2y) (5x-2y) = 25-x^2 - 4y^4
 
 
-Ejemplo 2
-(x^2 + 3)(x^2 - 3) = (x^4 -6)
+**_Ejemplo 2_**
+**Multiplicar (3 - 8x) (3 + 8x)  **
+_**SOLUCIÓN:**_   
+
+**Cuadrado del primer número:** (3)^2 = 9
+
+**Cuadrado del segundo número:** (8x)^2 = 64x^2
+
+**Así pues:** (3 - 8x) (3 + 8x) = 9- 64x^2
 
 
 
